@@ -1,8 +1,8 @@
 # ZX_» - Pro
 
-Custom Kitsune update channel.
+Custom Magisk update channel.
 
 Version: ZX_» - Pro  
-Version Code: 27001  
+Version Code: 28001  
 
-Update notification freeze untuk Magisk Kitsune.
+Update notification freeze untuk Magisk.
